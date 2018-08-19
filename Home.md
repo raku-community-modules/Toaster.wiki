@@ -43,7 +43,7 @@
 | [MagickWand](https://modules.perl6.org/dist/MagickWand) | libmagickwand-dev |
 | [Math::Primesieve](https://modules.perl6.org/dist/Math::Primesieve) | libprimesieve-dev |
 | [MsgPack](https://modules.perl6.org/dist/MsgPack) | libmsgpack-dev |
-| [Net::Curl](https://modules.perl6.org/dist/Net::Curl) | libcurl3-dev |
+| [Net::Curl](https://modules.perl6.org/dist/Net::Curl) | libcurl4-openssl-dev |
 | [Net::LibIDN](https://modules.perl6.org/dist/Net::LibIDN) | libidn11-dev |
 | [Net::LibIDN2](https://modules.perl6.org/dist/Net::LibIDN2) | libidn2-dev |
 | [Net::ZMQ](https://modules.perl6.org/dist/Net::ZMQ) | libzmq3-dev |
@@ -63,5 +63,5 @@
 
 As one command:
 ```
-apt install libfann-dev libimage-magick-perl libarchive13 libarchive13 libmp3lame0 libshout3 libogg-dev libvorbis-dev libcairo2-dev libcmark0 libbrotli-dev libsnappy-dev libodbc1 libodbc1 libusb-dev libnotmuch-dev libfreetype6 libgd-dev libgdbm-dev libglfw3 libsdl1.2-dev libgumbo-dev libexif12 libqrencode3 libgd-dev libimlib2-dev libperl-dev python-jupyter-core python3-jupyter-core liblmdb-dev libcurl4 libgit2-dev libyaml-dev libmagickwand-dev libprimesieve-dev libmsgpack-dev libcurl3-dev libidn11-dev libidn2-dev libzmq3-dev libopencv-dev g++ libreadline7 libsdl1.2-dev libsdl-mixer1.2-dev libsdl-image1.2-dev libssh-dev libssl-dev libtcc-dev golang-toml-dev libtagc0-dev libmarkdown2-dev libtcc-dev
+apt install libfann-dev libimage-magick-perl libarchive13 libarchive13 libmp3lame0 libshout3 libogg-dev libvorbis-dev libcairo2-dev libcmark0 libbrotli-dev libsnappy-dev libodbc1 libodbc1 libusb-dev libnotmuch-dev libfreetype6 libgd-dev libgdbm-dev libglfw3 libsdl1.2-dev libgumbo-dev libexif12 libqrencode3 libgd-dev libimlib2-dev libperl-dev python-jupyter-core python3-jupyter-core liblmdb-dev libcurl4 libgit2-dev libyaml-dev libmagickwand-dev libprimesieve-dev libmsgpack-dev libcurl4-openssl-dev libidn11-dev libidn2-dev libzmq3-dev libopencv-dev g++ libreadline7 libsdl1.2-dev libsdl-mixer1.2-dev libsdl-image1.2-dev libssh-dev libssl-dev libtcc-dev golang-toml-dev libtagc0-dev libmarkdown2-dev libtcc-dev
 ```
