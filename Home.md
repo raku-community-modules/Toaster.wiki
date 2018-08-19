@@ -49,7 +49,7 @@
 | [Net::ZMQ](https://modules.perl6.org/dist/Net::ZMQ) | libzmq3-dev |
 | [OpenCV](https://modules.perl6.org/dist/OpenCV) | libopencv-dev g++ |
 | [Parse::STDF](https://modules.perl6.org/dist/Parse::STDF) |  |
-| [Perl6 Snowball Binding](https://modules.perl6.org/dist/Perl6 Snowball Binding) |  |
+| [Perl6 Snowball Binding](https://modules.perl6.org/dist/Perl6%20Snowball%20Binding) |  |
 | [Readline](https://modules.perl6.org/dist/Readline) | libreadline7 |
 | [SDL](https://modules.perl6.org/dist/SDL) | libsdl1.2-dev libsdl-mixer1.2-dev libsdl-image1.2-dev |
 | [SSH::LibSSH](https://modules.perl6.org/dist/SSH::LibSSH) | libssh-dev |
