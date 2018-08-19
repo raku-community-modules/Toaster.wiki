@@ -2,7 +2,7 @@
 ## Table of modules with native deps
 | Module | Debian package |
 |--|--|
-| [AI::FANN](https://modules.perl6.org/dist/AI::FANN) | libfann libfann-dev |
+| [AI::FANN](https://modules.perl6.org/dist/AI::FANN) | libfann-dev |
 | [App::OrgSleep](https://modules.perl6.org/dist/App::OrgSleep) | libimage-magick-perl |
 | [Archive::Libarchive](https://modules.perl6.org/dist/Archive::Libarchive) | libarchive13 |
 | [Archive::Libarchive::Raw](https://modules.perl6.org/dist/Archive::Libarchive::Raw) | libarchive13 |
@@ -29,23 +29,23 @@
 | [Games::BubbleBreaker](https://modules.perl6.org/dist/Games::BubbleBreaker) | libsdl1.2-dev |
 | [Gumbo](https://modules.perl6.org/dist/Gumbo) | libgumbo-dev |
 | [IUP](https://modules.perl6.org/dist/IUP) |  |
-| [Image::Libexif](https://modules.perl6.org/dist/Image::Libexif) | libiupimglib |
-| [Image::QRCode](https://modules.perl6.org/dist/Image::QRCode) | libiupimglib |
+| [Image::Libexif](https://modules.perl6.org/dist/Image::Libexif) | libexif12 |
+| [Image::QRCode](https://modules.perl6.org/dist/Image::QRCode) | libqrencode3 |
 | [Image::Resize](https://modules.perl6.org/dist/Image::Resize) | libgd-dev |
 | [Imlib2](https://modules.perl6.org/dist/Imlib2) | libimlib2-dev |
 | [Inline::Perl5](https://modules.perl6.org/dist/Inline::Perl5) | libperl-dev |
 | [JavaScript::SpiderMonkey](https://modules.perl6.org/dist/JavaScript::SpiderMonkey) |  |
-| [Jupyter::Kernel](https://modules.perl6.org/dist/Jupyter::Kernel) | libzmq-dev python-jupyter-core python3-jupyter-core |
+| [Jupyter::Kernel](https://modules.perl6.org/dist/Jupyter::Kernel) | libzmq3-dev python-jupyter-core python3-jupyter-core |
 | [LMDB](https://modules.perl6.org/dist/LMDB) | liblmdb-dev |
 | [LibCurl](https://modules.perl6.org/dist/LibCurl) | libcurl4 |
 | [LibGit2](https://modules.perl6.org/dist/LibGit2) | libgit2-dev |
 | [LibYAML](https://modules.perl6.org/dist/LibYAML) | libyaml-dev |
 | [MagickWand](https://modules.perl6.org/dist/MagickWand) | libmagickwand-dev |
 | [Math::Primesieve](https://modules.perl6.org/dist/Math::Primesieve) | libprimesieve-dev |
-| [MsgPack](https://modules.perl6.org/dist/MsgPack) | libmsgpack |
+| [MsgPack](https://modules.perl6.org/dist/MsgPack) | libmsgpack-dev |
 | [Net::Curl](https://modules.perl6.org/dist/Net::Curl) | libcurl3-dev |
-| [Net::LibIDN](https://modules.perl6.org/dist/Net::LibIDN) | libidn |
-| [Net::LibIDN2](https://modules.perl6.org/dist/Net::LibIDN2) | libidn2 |
+| [Net::LibIDN](https://modules.perl6.org/dist/Net::LibIDN) | libidn11-dev |
+| [Net::LibIDN2](https://modules.perl6.org/dist/Net::LibIDN2) | libidn2-dev |
 | [Net::ZMQ](https://modules.perl6.org/dist/Net::ZMQ) | libzmq3-dev |
 | [OpenCV](https://modules.perl6.org/dist/OpenCV) | libopencv-dev g++ |
 | [Parse::STDF](https://modules.perl6.org/dist/Parse::STDF) |  |
@@ -59,3 +59,9 @@
 | [TagLibC](https://modules.perl6.org/dist/TagLibC) | libtagc0-dev |
 | [Text::Markdown::Discount](https://modules.perl6.org/dist/Text::Markdown::Discount) | libmarkdown2-dev |
 | [TinyCC](https://modules.perl6.org/dist/TinyCC) | libtcc-dev |
+
+
+As one command:
+```
+apt install libfann-dev libimage-magick-perl libarchive13 libarchive13 libmp3lame0 libshout3 libogg-dev libvorbis-dev libcairo2-dev libcmark0 libbrotli-dev libsnappy-dev libodbc1 libodbc1 libusb-dev libnotmuch-dev libfreetype6 libgd-dev libgdbm-dev libglfw3 libsdl1.2-dev libgumbo-dev libexif12 libqrencode3 libgd-dev libimlib2-dev libperl-dev python-jupyter-core python3-jupyter-core liblmdb-dev libcurl4 libgit2-dev libyaml-dev libmagickwand-dev libprimesieve-dev libmsgpack-dev libcurl3-dev libidn11-dev libidn2-dev libzmq3-dev libopencv-dev g++ libreadline7 libsdl1.2-dev libsdl-mixer1.2-dev libsdl-image1.2-dev libssh-dev libssl-dev libtcc-dev golang-toml-dev libtagc0-dev libmarkdown2-dev libtcc-dev
+```
