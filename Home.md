@@ -9,7 +9,7 @@
 | [Audio::Encode::LameMP3](https://modules.perl6.org/dist/Audio::Encode::LameMP3) | libmp3lame0 |
 | [Audio::Libshout](https://modules.perl6.org/dist/Audio::Libshout) | libshout3 |
 | [Audio::OggVorbis](https://modules.perl6.org/dist/Audio::OggVorbis) | libogg-dev libvorbis-dev |
-| [Audio::Taglib::Simple](https://modules.perl6.org/dist/Audio::Taglib::Simple) |  |
+| [Audio::Taglib::Simple](https://modules.perl6.org/dist/Audio::Taglib::Simple) | libtagc0-dev |
 | [Cairo](https://modules.perl6.org/dist/Cairo) | libcairo2-dev |
 | [CommonMark](https://modules.perl6.org/dist/CommonMark) | libcmark0 |
 | [Compress::Brotli](https://modules.perl6.org/dist/Compress::Brotli) | libbrotli-dev |
