@@ -17,7 +17,7 @@
 | [Cro::ZeroMQ](https://modules.perl6.org/dist/Cro::ZeroMQ) |  |
 | [DB::Pg](https://modules.perl6.org/dist/DB::Pg) |  |
 | [DBDish::ODBC](https://modules.perl6.org/dist/DBDish::ODBC) | libodbc1 |
-| [Desktop::Notify](https://modules.perl6.org/dist/Desktop::Notify) | libodbc1 |
+| [Desktop::Notify](https://modules.perl6.org/dist/Desktop::Notify) | libnotify4 |
 | [Device::Velleman::K8055](https://modules.perl6.org/dist/Device::Velleman::K8055) | libusb-dev |
 | [Digest::MurmurHash3](https://modules.perl6.org/dist/Digest::MurmurHash3) |  |
 | [Digest::xxHash](https://modules.perl6.org/dist/Digest::xxHash) |  |
